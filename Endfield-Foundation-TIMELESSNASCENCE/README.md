@@ -1,8 +1,4 @@
-### 原图
-
----
-
-视频
+### 原视频
 
 [Endfield Youtube](https://www.youtube.com/watch?v=E_ldw7QWOXs&t=112s)
 
